@@ -1,0 +1,61 @@
+[{
+  "_id": {
+    "$oid": "641f3cd38e7c30be590a4293"
+  },
+  "Doctor_ID": "D001",
+  "Doctor_Name": "Dr. John Doe",
+  "Phone_Number": "+230 5901 2746",
+  "Gmail": "johndoe@gmail.com",
+  "Department": "Cardiology",
+  "Availability": "Mon-Fri 9am-5pm"
+},{
+  "_id": {
+    "$oid": "641f3cd38e7c30be590a4294"
+  },
+  "Doctor_ID": "D002",
+  "Doctor_Name": "Dr. Jane Smith",
+  "Phone_Number": "+230 5871 7621",
+  "Gmail": "janesmith@gmail.com",
+  "Department": "Endocrinology",
+  "Availability": "Tue-Sat 10am-6pm"
+},{
+  "_id": {
+    "$oid": "641f3cd38e7c30be590a4295"
+  },
+  "Doctor_ID": "D003",
+  "Doctor_Name": "Dr. Bob Williams",
+  "Phone_Number": "+230 5878 9535",
+  "Gmail": "bobwilliams@gmail.com",
+  "Department": "Neurology",
+  "Availability": "Mon-Wed 8am-4pm"
+},{
+  "_id": {
+    "$oid": "641f3cd38e7c30be590a4297"
+  },
+  "Doctor_ID": "D005",
+  "Doctor_Name": "Dr. Michael Lee",
+  "Phone_Number": "+230 7014 5348",
+  "Gmail": "michaellee@gmail.com",
+  "Department": "Oncology",
+  "Availability": "Tue-Fri 9am-5pm"
+},{
+  "_id": {
+    "$oid": "641f3cd38e7c30be590a4298"
+  },
+  "Doctor_ID": "D006",
+  "Doctor_Name": "Dr. Gregory House",
+  "Phone_Number": "+230 1023 1235",
+  "Gmail": "HouseGregory@gmail.com",
+  "Department": "Diagnostic",
+  "Availability": "Tue-Fri 9am-5pm"
+},{
+  "_id": {
+    "$oid": "641f3cd38e7c30be590a4299"
+  },
+  "Doctor_ID": "D007",
+  "Doctor_Name": "Dr. Myriad Seb",
+  "Phone_Number": "+230 1923 1262",
+  "Gmail": "MyriadSeb@gmail.com",
+  "Department": "Therapist",
+  "Availability": "Mon-Fri 9am-5pm"
+}]

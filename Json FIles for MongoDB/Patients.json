@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "641375cf492ff67487f4a780"
+  },
+  "Patient_ID": "P001",
+  "Name": "Alice",
+  "Gender": "Female",
+  "Cellphone": "+230 5901 2746",
+  "Email": "Alice@gmail.com",
+  "Diagnosis": "Hypertension",
+  "Amount_Billed": 750,
+  "Amount_Paid": 750,
+  "Amount_Remaining": 0,
+  "Insurance": "Zyzz Insurance",
+  "Doctor_ID": "D007"
+},{
+  "_id": {
+    "$oid": "641375cf492ff67487f4a781"
+  },
+  "Patient_ID": "P002",
+  "Name": "Bob",
+  "Gender": "Male",
+  "Cellphone": "+230 5871 7621",
+  "Email": "Alice@gmail.com",
+  "Diagnosis": "Hypertension",
+  "Amount_Billed": 500,
+  "Amount_Paid": 200,
+  "Amount_Remaining": 300,
+  "Insurance": "XYZ Insurance",
+  "Doctor_ID": "D006"
+},{
+  "_id": {
+    "$oid": "641375cf492ff67487f4a782"
+  },
+  "Patient_ID": "P003",
+  "Name": "John",
+  "Gender": "Male",
+  "Cellphone": "+230 5878 9535",
+  "Email": "Alice@gmail.com",
+  "Diagnosis": "Hypertension",
+  "Amount_Billed": 750,
+  "Amount_Paid": 750,
+  "Amount_Remaining": 0,
+  "Insurance": "ABBA Insurance",
+  "Doctor_ID": "D005"
+},{
+  "_id": {
+    "$oid": "641375cf492ff67487f4a784"
+  },
+  "Patient_ID": "P005",
+  "Name": "Ashley",
+  "Gender": "Female",
+  "Cellphone": "+230 5478 6503",
+  "Email": "Alice@gmail.com",
+  "Diagnosis": "Hypertension",
+  "Amount_Billed": 1500,
+  "Amount_Paid": 500,
+  "Amount_Remaining": 1000,
+  "Insurance": "None",
+  "Doctor_ID": "D003"
+},{
+  "_id": {
+    "$oid": "641375cf492ff67487f4a785"
+  },
+  "Patient_ID": "P006",
+  "Name": "Greg",
+  "Gender": "Male",
+  "Cellphone": "+230 7014 5348",
+  "Email": "Alice@gmail.com",
+  "Diagnosis": "Hypertension",
+  "Amount_Billed": 800,
+  "Amount_Paid": 800,
+  "Amount_Remaining": 0,
+  "Insurance": "Reddy Zower Insurance",
+  "Doctor_ID": "D002"
+},{
+  "_id": {
+    "$oid": "641375cf492ff67487f4a786"
+  },
+  "Patient_ID": "P007",
+  "Name": "Proctor",
+  "Gender": "Male",
+  "Cellphone": "+230 5878 0184",
+  "Email": "Alice@gmail.com",
+  "Diagnosis": "Hypertension",
+  "Amount_Billed": 1200,
+  "Amount_Paid": 0,
+  "Amount_Remaining": 1200,
+  "Insurance": "ABC Insurance",
+  "Doctor_ID": "D001"
+}]
